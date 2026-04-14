@@ -1,0 +1,30 @@
+/* Transforma el span dentro del párrafo en un bloque */
+span {
+    display: block;
+    background-color: #f0f0f0;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+/* Cambia los ítems de la lista a elementos en línea */
+.lista li {
+    display: inline;
+    margin-right: 10px;
+}
+
+/* Aplica inline-block a las cajas */
+.caja {
+    display: inline-block;
+    width: 100px;
+    height: 100px;
+    background-color: #4CAF50;
+    color: white;
+    text-align: center;
+    line-height: 100px;
+    margin: 10px;
+}
+
+/* Estilo específico para la nueva caja */
+.cuadrado {
+    background-color: blue;
+}
